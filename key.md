@@ -24,12 +24,9 @@ nav: basics
 </script>
 <noscript>Please enable JavaScript to signup for an <a href="http://api.data.gov/">api.data.gov</a> API key.</noscript>
 {% endraw %}
-
 ##### Disclaimer: GSA Auction API Data Reuse
 
-
 By accessing and using this API, you agree to the following conditions:
-
 
 **No Government Affiliation:** You must not present your website or data reuse as affiliated with, endorsed by, or operated by the U.S. General Services Administration (GSA) or any oth
 er component of the U.S. Government.
